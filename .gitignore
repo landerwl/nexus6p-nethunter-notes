@@ -1,0 +1,23 @@
+# Credentials, keys, local backups and test data
+.secrets/
+*.key
+*.pem
+*.img
+*.apk
+*.pcap
+*.pcapng
+*.cap
+*.hc22000
+*.log
+*.jpg
+*.jpeg
+*.png
+wordlists/
+bk/
+backup/
+adb.tar
+
+# Editor/OS files
+__pycache__/
+*.pyc
+.DS_Store

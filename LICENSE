@@ -1,0 +1,22 @@
+This repository is licensed under the GNU General Public License, version 2 or
+(at your option) any later version (SPDX: GPL-2.0-or-later), except for the
+third-party-derived parts listed below.
+
+- `scripts/post-fs-data.patched.sh` is a modified copy of `post-fs-data.sh`
+  from the Kali NetHunter angler installer's Magisk module. Upstream copyright
+  belongs to the Kali NetHunter project / Offensive Security; the file is
+  distributed under GPL-2.0-or-later. The local changes are marked with
+  `# patched:` comments.
+- `kalilibnexmon.so`, the NetHunter kernel, LineageOS, TWRP, Magisk, Nexmon,
+  Gcam Services Provider, GCam ports, F-Droid, Aurora Store and AppGallery are
+  third-party works with their own licenses/terms; they are not included in
+  this repository (see `NOTICE.md` for links).
+
+The documentation, `scripts/fixpcap.py`, `scripts/monitor-capture.sh` and
+`scripts/backup-partitions.sh` are released under GPL-2.0-or-later. The full
+text of GPL version 2 is in `LICENSE.GPL-2.0-text` (copied from
+`/usr/share/common-licenses/GPL-2` of a Debian system). Newer versions are at
+https://www.gnu.org/licenses/.
+
+THERE IS NO WARRANTY, to the extent permitted by law. See sections 11 and 12 of
+the license text.
